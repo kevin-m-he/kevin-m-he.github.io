@@ -5,10 +5,10 @@
 	<meta content="width=device-width, initial-scale=1" name="viewport">
 	<meta content="Kevin Matthew He" name="author">
 	<title>Kevin Matthew He</title>
-	<meta content="I build AI systems end-to-end, and I write novels." name="description">
+	<meta content="I build AI systems end-to-end, I write novels, and I make music." name="description">
 	<script>document.documentElement.classList.add('loading');</script>
-	<link href="styles.css?v=1" rel="stylesheet">
-	<script src="scripts.js?v=1" defer></script>
+	<link href="styles.css?v=2" rel="stylesheet">
+	<script src="scripts.js?v=2" defer></script>
 </head>
 
 <body>
@@ -16,10 +16,13 @@
 		<nav class="tabs" role="tablist" aria-label="Site sections">
 			<button role="tab" id="tab-about" aria-controls="panel-about" aria-selected="true" tabindex="0">[About]</button>
 			<button role="tab" id="tab-work" aria-controls="panel-work" aria-selected="false" tabindex="-1">[Work]</button>
-			<button role="tab" id="tab-writing" aria-controls="panel-writing" aria-selected="false" tabindex="-1">[Writing]</button>
+			<button role="tab" id="tab-books" aria-controls="panel-books" aria-selected="false" tabindex="-1">[Books]</button>
+			<button role="tab" id="tab-music" aria-controls="panel-music" aria-selected="false" tabindex="-1">[Music]</button>
 			<button role="tab" id="tab-resume" aria-controls="panel-resume" aria-selected="false" tabindex="-1">[Resume]</button>
 		</nav>
 		<main class="content">
+
+			<!-- ============================ ABOUT ============================ -->
 			<section role="tabpanel" id="panel-about" aria-labelledby="tab-about" class="tab">
 				<div class="flex-container">
 					<div class="column-left">
@@ -30,41 +33,76 @@
 						<p>Senior Data Analyst, Vanguard <br>Malvern, Pennsylvania</p>
 						<a class="email-link" data-u="kevinhe516" data-d="moc.liamg">[email]</a><br>
 						<a href="docs/Kevin_Matthew_He_Resume.pdf">[resume&nbsp;pdf]</a><br>
-						<a href="docs/Kevin_Matthew_He_Resume.docx">[resume&nbsp;docx]</a><br>
-						<a href="https://github.com/kevin-m-he" target="_blank" rel="noopener noreferrer">[github]</a>
+						<a href="https://enjoimusic.dev/" target="_blank" rel="noopener noreferrer">[enjoimusic.dev]</a><br>
+						<a href="https://github.com/kevin-m-he" target="_blank" rel="noopener noreferrer">[github]</a><br>
+						<a href="https://www.amazon.com/stores/Kevin-He/author/B0GXY5WKFC" target="_blank" rel="noopener noreferrer">[amazon&nbsp;author]</a><br>
+						<a href="https://open.spotify.com/artist/4IR6YqJzteDRxlbQDHmPvH" target="_blank" rel="noopener noreferrer">[spotify]</a><br>
+						<a href="https://public.tableau.com/app/profile/kevin.he3159/vizzes" target="_blank" rel="noopener noreferrer">[tableau]</a>
 					</div>
 				</div>
 
-				<p class="lede">I build AI systems end-to-end &mdash; shipped, deployed, and paying their own hosting bill &mdash; and I write novels. The two halves are the same habit: take something that only exists as a description, and force it all the way into a thing you can actually open.</p>
+				<p class="lede">I build AI systems end-to-end &mdash; shipped, deployed, and paying their own hosting bill &mdash; and I write novels, and I make records. The three are the same habit: take something that only exists as a description, and force it all the way into a thing you can actually open.</p>
 
-				<p>By day I work in fund oversight analytics at Vanguard, where I build cost models and reporting frameworks that senior leadership and the Board&rsquo;s Audit Committee use to make sourcing decisions. Outside of it I ship: a live AI song-generation web app, a Steam market-simulation game, a molecular-binding visualizer built with a medicinal chemist, and four book-length manuscripts.</p>
+				<p>By day I work in fund oversight analytics at Vanguard, where I build cost models and reporting frameworks that senior leadership and the Board&rsquo;s Audit Committee use to make sourcing decisions. Outside of it I ship: a live AI song-generation web app, a Steam market-simulation game, a molecular-binding visualizer built with a medicinal chemist, eight published titles, and a catalog of singles.</p>
 
-				<p>Most of what is listed on this site was built solo, in evenings, with agentic tooling driven hard &mdash; multi-agent authoring fleets for the novels, and a GPU render pipeline for the audio work. I am currently focused on ML systems and performance.</p>
+				<p>Most of what is listed here was built solo, in evenings, with agentic tooling driven hard &mdash; multi-agent authoring fleets for the novels, a GPU render pipeline for the audio work. I am currently focused on ML systems and performance.</p>
+
+				<p class="meta">The four novels form a sequence called <em>I Hate Swimming.</em> &mdash; and everything in it started in one long, unedited notebook of ideas.</p>
 			</section>
 
+			<!-- ============================ WORK ============================ -->
 			<section role="tabpanel" id="panel-work" aria-labelledby="tab-work" class="tab">
 				<h2>Shipped Systems</h2>
 
 				<p><strong>enjoi&#20139;&#21463; &mdash; reference-to-release song generator</strong><br>
 				Live at <a href="https://enjoimusic.dev" target="_blank" rel="noopener noreferrer">enjoimusic.dev</a>. Python/FastAPI + React/TypeScript.<br>
-				<button class="abstract-toggle" aria-expanded="false" aria-controls="abs-enjoi">[<span class="chevron" aria-hidden="true">&#9656;</span>details]</button> <a href="https://enjoimusic.dev" target="_blank" rel="noopener noreferrer">[visit&nbsp;site]</a></p>
+				<button class="abstract-toggle" aria-expanded="false" aria-controls="abs-enjoi">[<span class="chevron" aria-hidden="true">&#9656;</span>details]</button> <a href="https://enjoimusic.dev" target="_blank" rel="noopener noreferrer">[visit&nbsp;site]</a> <a href="https://github.com/kevin-m-he/enjoi-" target="_blank" rel="noopener noreferrer">[source]</a></p>
 				<div id="abs-enjoi" class="abstract" hidden="until-found">
 					A user uploads a reference track and a vocal take; the pipeline analyzes the reference, generates an original instrumental that matches its style without copying it, places the vocal per-phrase against the grid, then mixes and masters the result. The default generation engine builds beats from a licensed commercial loop library on one frozen integer sample grid &mdash; loops warped to exact whole-bar lengths, a chord spine derived from the anchor harmony&rsquo;s chroma, and deterministic swing &mdash; with MusicGen, SoundFont, and a procedural synth as fallbacks. The mastering chain runs tonal balance into glue compression into loudness normalization into a 4&times;-oversampled true-peak limiter, landing around &minus;11 LUFS at &minus;1 dBTP. A similarity dial maps the UI scale onto internal thresholds: above 70 it locks the reference key and mode, above 90 it reproduces the reference structure verbatim, while a salted content seed guarantees regeneration yields new music at the same style match. Deployed as a Cloudflare Workers static frontend against a Dockerized backend on a Hetzner box with Caddy handling automatic HTTPS, plus a token-gated R2 Worker serving the sample library on demand.
 				</div>
 
 				<p><strong>Bonk Market &mdash; stock-trading simulation game</strong><br>
-				Unreal Engine 5.5, C++. Published on Steam (app id 4785050).<br>
-				<button class="abstract-toggle" aria-expanded="false" aria-controls="abs-bonk">[<span class="chevron" aria-hidden="true">&#9656;</span>details]</button></p>
+				Unreal Engine 5.5, C++. Published on Steam.<br>
+				<button class="abstract-toggle" aria-expanded="false" aria-controls="abs-bonk">[<span class="chevron" aria-hidden="true">&#9656;</span>details]</button> <a href="https://store.steampowered.com/app/4785050/Bonk_Market/" target="_blank" rel="noopener noreferrer">[view&nbsp;on&nbsp;steam]</a> <a href="https://github.com/kevin-m-he/Bonk-Market-Privacy-Policy" target="_blank" rel="noopener noreferrer">[privacy&nbsp;policy]</a></p>
 				<div id="abs-bonk" class="abstract" hidden="until-found">
 					A market sim tracking a player portfolio across a thousand generated equities, with an engine modeling news, splits, buybacks, and options. Prices are a deterministic pure function of ticker and calendar minute, shared identically by every client, so the entire market is reproducible from a seed rather than synchronized over the network. The backend is a Cloudflare Worker with a KV store and a one-minute cron that aggregates sentiment and hosts the global net-worth leaderboard &mdash; moved off the platform leaderboard because its max-value stat ingestion could never lower a score after a player went bankrupt, which made bankruptcy free. Solo developed, packaged, and shipped.
 				</div>
 
-				<p><strong>Small-molecule drug discovery visualizer</strong><br>
-				Desktop application. Built with a medicinal-chemistry PhD and former drug-development CEO.<br>
-				<button class="abstract-toggle" aria-expanded="false" aria-controls="abs-drug">[<span class="chevron" aria-hidden="true">&#9656;</span>details]</button></p>
+				<p><strong>Small-Molecule Drug Candidate Visualizer</strong><br>
+				Python desktop application. Built with a medicinal-chemistry PhD and former drug-development CEO.<br>
+				<button class="abstract-toggle" aria-expanded="false" aria-controls="abs-drug">[<span class="chevron" aria-hidden="true">&#9656;</span>details]</button> <a href="https://github.com/kevin-m-he/Small-Molecule-Drug-Candidate-Visualizer" target="_blank" rel="noopener noreferrer">[source]</a></p>
 				<div id="abs-drug" class="abstract" hidden="until-found">
-					Visualizes how small-molecule candidates bind to protein structures pulled from the RCSB Protein Data Bank, giving a chemist an interactive read on candidate geometry without a full computational-chemistry stack.
+					Visualizes how small-molecule candidates bind to protein structures pulled from the RCSB Protein Data Bank, giving a chemist an interactive read on candidate geometry without standing up a full computational-chemistry stack.
 				</div>
+
+				<h2>Tableau Public</h2>
+
+				<p><strong>All-ETF Portfolio Optimizer</strong><br>
+				Markowitz mean-variance optimization across Vanguard&rsquo;s full ETF lineup.<br>
+				<button class="abstract-toggle" aria-expanded="false" aria-controls="abs-etf">[<span class="chevron" aria-hidden="true">&#9656;</span>details]</button> <a href="https://public.tableau.com/app/profile/kevin.he3159/viz/All-ETFPortfolioOptimizer/All-ETFPortfolioOptimizer" target="_blank" rel="noopener noreferrer">[open&nbsp;viz]</a> <a href="https://github.com/kevin-m-he/ETF-Portfolio-Data-Pull" target="_blank" rel="noopener noreferrer">[data&nbsp;pull&nbsp;source]</a></p>
+				<div id="abs-etf" class="abstract" hidden="until-found">
+					An interactive efficient-frontier explorer built on a generated allocation dataset covering all 76 Vanguard ETFs. The companion repository holds the Python and Jupyter pipeline that pulls the price history and computes the Markowitz allocations feeding the dashboard.
+				</div>
+
+				<p><strong>MELI Stock Analysis Dashboard</strong><br>
+				Single-equity fundamentals and price-action dashboard.<br>
+				<a href="https://public.tableau.com/app/profile/kevin.he3159/viz/StockDashboard_16454842667280/BasicInformation" target="_blank" rel="noopener noreferrer">[open&nbsp;viz]</a></p>
+
+				<h2>Open Source</h2>
+
+				<p>All public repositories at <a href="https://github.com/kevin-m-he" target="_blank" rel="noopener noreferrer">github.com/kevin-m-he</a>.</p>
+
+				<ul class="repo-list">
+					<li><a href="https://github.com/kevin-m-he/enjoi-" target="_blank" rel="noopener noreferrer">enjoi-</a> <span class="lang">Python</span><br>Free song maker based on a reference track you search from YouTube.</li>
+					<li><a href="https://github.com/kevin-m-he/fractal_model_-" target="_blank" rel="noopener noreferrer">fractal_model_-</a> <span class="lang">Python</span><br>Fractal modeling experiments.</li>
+					<li><a href="https://github.com/kevin-m-he/Small-Molecule-Drug-Candidate-Visualizer" target="_blank" rel="noopener noreferrer">Small-Molecule-Drug-Candidate-Visualizer</a> <span class="lang">Python</span><br>Protein-binding visualizer over RCSB Protein Data Bank structures.</li>
+					<li><a href="https://github.com/kevin-m-he/memoirfromnazareth" target="_blank" rel="noopener noreferrer">memoirfromnazareth</a> <span class="lang">HTML</span><br>A memoir &mdash; twelve pages, freely offered.</li>
+					<li><a href="https://github.com/kevin-m-he/ETF-Portfolio-Data-Pull" target="_blank" rel="noopener noreferrer">ETF-Portfolio-Data-Pull</a> <span class="lang">Jupyter Notebook</span><br>Python scripts generating Markowitz portfolio allocation datasets across Vanguard&rsquo;s 76 available ETFs.</li>
+					<li><a href="https://github.com/kevin-m-he/Bonk-Market-Privacy-Policy" target="_blank" rel="noopener noreferrer">Bonk-Market-Privacy-Policy</a><br>Privacy policy for Bonk Market.</li>
+					<li><a href="https://github.com/kevin-m-he/Plot-Bollinger-Bands" target="_blank" rel="noopener noreferrer">Plot-Bollinger-Bands</a> <span class="lang">Python</span><br>Enter a ticker and a day count; visualizes Bollinger bands with a 10-day moving average against adjusted close.</li>
+					<li><a href="https://github.com/kevin-m-he/Wiki-Summary-Finder" target="_blank" rel="noopener noreferrer">Wiki-Summary-Finder</a> <span class="lang">Python</span><br>A simple Wikipedia search tool built on the wikipedia library.</li>
+					<li><a href="https://github.com/kevin-m-he/Montecarlo-Distribution" target="_blank" rel="noopener noreferrer">Montecarlo-Distribution</a> <span class="lang">Python</span><br>Dice-roll simulation visualized over 100 trials.</li>
+				</ul>
 
 				<h2>Writing on Organizations</h2>
 
@@ -84,47 +122,82 @@
 				Produced the monthly Global Invoice Approval deck for senior leadership. Drove data-quality and standardization practice across an AWS S3 data lake holding invoice and business-unit data.</p>
 			</section>
 
-			<section role="tabpanel" id="panel-writing" aria-labelledby="tab-writing" class="tab">
-				<h2>Novels</h2>
+			<!-- ============================ BOOKS ============================ -->
+			<section role="tabpanel" id="panel-books" aria-labelledby="tab-books" class="tab">
+				<h2>I Hate Swimming.</h2>
 
-				<p><strong>SYSTEM 32</strong><br>
-				Epic novel. 103,000 words, 296 pages. Print interior typeset 6&Prime;&times;9&Prime;.<br>
-				<button class="abstract-toggle" aria-expanded="false" aria-controls="abs-s32">[<span class="chevron" aria-hidden="true">&#9656;</span>about]</button> <a href="docs/SYSTEM_32_Kevin_Matthew_He_Print_Interior.pdf" target="_blank" rel="noopener noreferrer">[read&nbsp;pdf]</a> <a href="docs/SYSTEM_32_Kevin_Matthew_He_Manuscript.docx">[manuscript&nbsp;docx]</a></p>
-				<div id="abs-s32" class="abstract" hidden="until-found">
-					A prologue, thirty chapters, and an epilogue across five parts, expanded from a 14,000-word draft into a full epic in the register of high fantasy politics crossed with systems fiction. A locked canon bible governs the world &mdash; the drag, engil, and adom castes, the economy of manna, and a protagonist whose four abilities are fixed from the outset and pay off in sequence at the climax. Written through a pipeline of ten author personas over three passes with a continuity editor, then put through three independent five-member review boards until it passed unanimously.
-				</div>
+				<p class="meta">A four-book sequence. All titles available at my <a href="https://www.amazon.com/stores/Kevin-He/author/B0GXY5WKFC" target="_blank" rel="noopener noreferrer">Amazon author page</a>.</p>
 
-				<p><strong>Magenta Pilots</strong><br>
-				Novel. ~86,000 words, 36 chapters in 6 parts. Print interior typeset 5&Prime;&times;8&Prime;.<br>
-				<button class="abstract-toggle" aria-expanded="false" aria-controls="abs-magenta">[<span class="chevron" aria-hidden="true">&#9656;</span>about]</button> <a href="docs/Magenta_Pilots_Print_Interior.pdf" target="_blank" rel="noopener noreferrer">[read&nbsp;pdf]</a> <a href="docs/Magenta_Pilots_Manuscript.docx">[manuscript&nbsp;docx]</a></p>
-				<div id="abs-magenta" class="abstract" hidden="until-found">
-					A first-person testament narrated by Kai Hu, who calls himself the good historian. The book is built on a rule that numbers are sacred &mdash; 5:55 AM, the recurring 555 and 777, the iteration counts &mdash; and that its faith content is played sincerely and never ironically. Certain contradictions in the record are preserved deliberately rather than resolved, because the narrator is a historian and the history does not agree with itself. The first line and the final two lines were fixed before the book was written and never moved.
-				</div>
-
-				<p><strong>The Water Spirit</strong><br>
-				Novel.<br>
-				<button class="abstract-toggle" aria-expanded="false" aria-controls="abs-water">[<span class="chevron" aria-hidden="true">&#9656;</span>about]</button> <a href="docs/The_Water_Spirit_Kevin_Matthew_He.pdf" target="_blank" rel="noopener noreferrer">[read&nbsp;pdf]</a> <a href="docs/The_Water_Spirit_Kevin_Matthew_He.docx">[manuscript&nbsp;docx]</a></p>
-				<div id="abs-water" class="abstract" hidden="until-found">
-					Typeset and print-ready. Available in full above.
-				</div>
-
-				<h2>Screen</h2>
-
-				<p><strong>The Color of a Mandala</strong><br>
-				Feature screenplay, with accompanying prose treatment.<br>
-				<button class="abstract-toggle" aria-expanded="false" aria-controls="abs-mandala">[<span class="chevron" aria-hidden="true">&#9656;</span>about]</button> <a href="docs/The_Color_of_a_Mandala.pdf" target="_blank" rel="noopener noreferrer">[read&nbsp;pdf]</a> <a href="docs/The_Color_of_a_Mandala_Screenplay.docx">[screenplay&nbsp;docx]</a></p>
+				<p><strong>The Color of a Mandala</strong> &mdash; <span class="meta">Book 1 of 4</span><br>
+				Kindle and paperback.<br>
+				<button class="abstract-toggle" aria-expanded="false" aria-controls="abs-mandala">[<span class="chevron" aria-hidden="true">&#9656;</span>about]</button> <a href="https://www.amazon.com/dp/B0GLTLZDNC" target="_blank" rel="noopener noreferrer">[amazon]</a> <a href="docs/The_Color_of_a_Mandala_Screenplay.docx">[screenplay&nbsp;docx]</a></p>
 				<div id="abs-mandala" class="abstract" hidden="until-found">
-					A feature screenplay developed alongside a full prose version of the same story, so the structure could be tested in both forms before locking.
+					Two scientists are dating. One abandons time-travel research because he fears the repercussions; the other finishes it. When a press conference announces that humanity has lost the fight against climate change &mdash; and that the carbon-sequestering material which would have prevented it arrived five years too late &mdash; she reverse-engineers the material and travels back to plant it anonymously in a young researcher&rsquo;s lab. The world is saved. Hers is not the world she left. She arrives in a timeline where she was never born, where her husband is a brilliant, apathetic Harvard freshman who has never met her, and where the woman who saved everyone has no credentials, no family, and a job pouring coffee. The book is about what her husband actually meant when he said a human who time travels would have to give up everything in order to gain nothing. A feature screenplay was developed alongside the novel so the structure could be tested in both forms.
 				</div>
+
+				<p><strong>SYSTEM 32</strong> &mdash; <span class="meta">Book 2 of 4</span><br>
+				Hardcover. 103,000 words, 296 pages.<br>
+				<button class="abstract-toggle" aria-expanded="false" aria-controls="abs-s32">[<span class="chevron" aria-hidden="true">&#9656;</span>about]</button> <a href="https://www.amazon.com/dp/B0H9ZJ36T4" target="_blank" rel="noopener noreferrer">[amazon]</a></p>
+				<div id="abs-s32" class="abstract" hidden="until-found">
+					A prologue, thirty chapters, and an epilogue across five parts, expanded from a 14,000-word draft into a full epic in the register of high-fantasy politics crossed with systems fiction. A locked canon governs the world &mdash; the drag, engil, and adom castes, the economy of manna, and a protagonist whose four abilities are fixed from the outset and pay off in sequence at the climax. Written through a pipeline of ten author personas over three passes with a continuity editor, then put through three independent five-member review boards until it passed unanimously.
+				</div>
+
+				<p><strong>Magenta Pilots</strong> &mdash; <span class="meta">Book 3 of 4</span><br>
+				Paperback. ~86,000 words, 36 chapters in 6 parts.<br>
+				<button class="abstract-toggle" aria-expanded="false" aria-controls="abs-magenta">[<span class="chevron" aria-hidden="true">&#9656;</span>about]</button> <a href="https://www.amazon.com/dp/B0H8J19TR8" target="_blank" rel="noopener noreferrer">[amazon]</a></p>
+				<div id="abs-magenta" class="abstract" hidden="until-found">
+					A first-person testament narrated by Kai Hu, who calls himself the good historian. It opens on a father telling his son not to fear the river spirit, and moves through four ancient portals &mdash; Sinai, a sealed tree in Tibet, a mirror lake in the rainforest, and a crawlspace in the Grand Canyon &mdash; into Project Thunderbirds, a CIA program that puts an immigrant organic chemist named Woi Hu into the last of them, on a cloned body, across hundreds of millions of iterations. The book is built on a rule that numbers are sacred: 5:55 AM, the recurring 555 and 777, the iteration counts. Its faith content is played sincerely and never ironically, and certain contradictions in the record are preserved deliberately rather than resolved, because the narrator is a historian and the history does not agree with itself.
+				</div>
+
+				<p><strong>The Water Spirit, Finale</strong> &mdash; <span class="meta">Book 4 of 4</span><br>
+				The final installment.<br>
+				<a href="https://www.amazon.com/dp/B0HFQZ4437" target="_blank" rel="noopener noreferrer">[amazon]</a></p>
+
+				<h2>Other Titles</h2>
 
 				<p><strong>The Patient God</strong><br>
-				Short work.<br>
-				<button class="abstract-toggle" aria-expanded="false" aria-controls="abs-patient">[<span class="chevron" aria-hidden="true">&#9656;</span>about]</button> <a href="docs/The_Patient_God.pdf" target="_blank" rel="noopener noreferrer">[read&nbsp;pdf]</a> <a href="docs/The_Patient_God.docx">[docx]</a></p>
-				<div id="abs-patient" class="abstract" hidden="until-found">
-					A short piece, later developed into a shot list for screen.
+				Kindle and paperback. Rated 5.0 out of 5.<br>
+				<a href="https://www.amazon.com/dp/B0GXQSBLK6" target="_blank" rel="noopener noreferrer">[amazon]</a></p>
+
+				<p><strong>A Memoir from Nazareth</strong><br>
+				Kindle. Also published free as a twelve-page web edition.<br>
+				<a href="https://www.amazon.com/dp/B0HFRDWXKW" target="_blank" rel="noopener noreferrer">[amazon]</a> <a href="https://github.com/kevin-m-he/memoirfromnazareth" target="_blank" rel="noopener noreferrer">[free&nbsp;web&nbsp;edition]</a></p>
+
+				<p><strong>Input;</strong><br>
+				Kindle.<br>
+				<button class="abstract-toggle" aria-expanded="false" aria-controls="abs-input">[<span class="chevron" aria-hidden="true">&#9656;</span>about]</button> <a href="https://www.amazon.com/dp/B0HFQZX2G4" target="_blank" rel="noopener noreferrer">[amazon]</a></p>
+				<div id="abs-input" class="abstract" hidden="until-found">
+					The source notebook. Every book above began as an entry in one long unedited document &mdash; premises, arguments with myself, whole plots written out in a single unbroken paragraph, and the seed passages that survived verbatim into the finished novels. <em>Input;</em> is that document, published as it stands rather than cleaned up, because the interesting part is the distance between the note and the book.
 				</div>
 			</section>
 
+			<!-- ============================ MUSIC ============================ -->
+			<section role="tabpanel" id="panel-music" aria-labelledby="tab-music" class="tab">
+				<h2>KevHe</h2>
+
+				<p>Recording as <strong>KevHe</strong>. Full catalog on <a href="https://open.spotify.com/artist/4IR6YqJzteDRxlbQDHmPvH" target="_blank" rel="noopener noreferrer">Spotify</a>.</p>
+
+				<p class="meta">Written, produced, mixed, and mastered independently. The production tooling behind this catalog is the same pipeline that became <a href="https://enjoimusic.dev" target="_blank" rel="noopener noreferrer">enjoimusic.dev</a>.</p>
+
+				<h2>Releases</h2>
+
+				<ul class="repo-list">
+					<li><strong>1983 TO 1984</strong> <span class="lang">latest release</span></li>
+					<li><strong>JAHMIR MAPP</strong></li>
+					<li><strong>the way the lord goes</strong></li>
+					<li><strong>Shut Me Out</strong></li>
+					<li><strong>i can&rsquo;t remember</strong></li>
+					<li><strong>YOU WONT UNDERSTAND WWIII</strong></li>
+					<li><strong>YUUH</strong></li>
+					<li><strong>momma said</strong></li>
+					<li><strong>Flip a Bag</strong></li>
+					<li><strong>Back Then</strong></li>
+				</ul>
+
+				<p><a href="https://open.spotify.com/artist/4IR6YqJzteDRxlbQDHmPvH" target="_blank" rel="noopener noreferrer">[listen&nbsp;on&nbsp;spotify]</a></p>
+			</section>
+
+			<!-- ============================ RESUME ============================ -->
 			<section role="tabpanel" id="panel-resume" aria-labelledby="tab-resume" class="tab">
 				<h2>Resume</h2>
 				<p><a href="docs/Kevin_Matthew_He_Resume.pdf" target="_blank" rel="noopener noreferrer">[download&nbsp;pdf]</a> <a href="docs/Kevin_Matthew_He_Resume.docx">[download&nbsp;docx]</a></p>
@@ -149,10 +222,10 @@
 
 				<h3>Selected Projects</h3>
 				<ul>
-					<li><strong>enjoi&#20139;&#21463;</strong> &mdash; live AI song-generation web app (<a href="https://enjoimusic.dev" target="_blank" rel="noopener noreferrer">enjoimusic.dev</a>). Python/FastAPI backend, React/TypeScript frontend, Cloudflare Workers edge, Dockerized GPU-capable render host, token-gated R2 sample CDN. Full generate&rarr;mix&rarr;master pipeline ending in an oversampled true-peak limiter.</li>
-					<li><strong>Bonk Market</strong> &mdash; Unreal Engine 5.5 C++ stock-market sim shipped on Steam. Deterministic minute-seeded price engine across 1,000 equities; Cloudflare Worker backend with KV, cron aggregation, and a global leaderboard.</li>
-					<li><strong>Small-molecule drug discovery visualizer</strong> &mdash; desktop app built with a medicinal-chemistry PhD, rendering candidate binding against RCSB Protein Data Bank structures.</li>
-					<li><strong>Book-length fiction</strong> &mdash; four manuscripts including <em>SYSTEM 32</em> (103k words) and <em>Magenta Pilots</em> (86k words), produced through multi-agent authoring pipelines with continuity and review-board passes.</li>
+					<li><strong>enjoi&#20139;&#21463;</strong> &mdash; live AI song-generation web app (<a href="https://enjoimusic.dev" target="_blank" rel="noopener noreferrer">enjoimusic.dev</a>). Python/FastAPI backend, React/TypeScript frontend, Cloudflare Workers edge, Dockerized GPU-capable render host, token-gated R2 sample CDN.</li>
+					<li><strong>Bonk Market</strong> &mdash; Unreal Engine 5.5 C++ market simulation <a href="https://store.steampowered.com/app/4785050/Bonk_Market/" target="_blank" rel="noopener noreferrer">shipped on Steam</a>. Deterministic minute-seeded price engine across 1,000 equities; Cloudflare Worker backend with KV, cron aggregation, and a global leaderboard.</li>
+					<li><strong>All-ETF Portfolio Optimizer</strong> &mdash; <a href="https://public.tableau.com/app/profile/kevin.he3159/vizzes" target="_blank" rel="noopener noreferrer">Tableau Public</a> dashboard over a Markowitz allocation dataset covering Vanguard&rsquo;s 76 ETFs, fed by a Python/Jupyter pipeline.</li>
+					<li><strong>Published author</strong> &mdash; eight titles including the four-book sequence <em>I Hate Swimming.</em>, produced through multi-agent authoring pipelines with continuity and review-board passes against a locked canon specification.</li>
 				</ul>
 
 				<h3>Education</h3>
