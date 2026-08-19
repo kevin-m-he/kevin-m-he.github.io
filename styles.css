@@ -133,6 +133,26 @@ li::marker { color: var(--cyan-deep); }
 
 .meta { color: var(--ink-dim); font-size: 15px; }
 
+.status {
+	font-family: var(--mono);
+	font-size: 13px;
+	color: var(--ink-dim);
+	border-left: 2px solid var(--cyan-deep);
+	padding-left: 9px;
+	display: inline-block;
+	margin: 5px 0;
+}
+
+.pullquote {
+	font-size: 17px;
+	line-height: 1.5;
+	color: var(--cyan-soft);
+	font-style: italic;
+	margin: 0 0 14px;
+}
+
+.abstract p:last-child { margin-bottom: 0; }
+
 .repo-list { list-style: none; padding-left: 0; }
 
 .repo-list li {

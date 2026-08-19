@@ -75,6 +75,18 @@
 					Visualizes how small-molecule candidates bind to protein structures pulled from the RCSB Protein Data Bank, giving a chemist an interactive read on candidate geometry without standing up a full computational-chemistry stack.
 				</div>
 
+				<h2>Patent Filings</h2>
+
+				<p><strong>Gradiometric Dual-Flux Floating Tunable Coupler</strong><br>
+				Superconducting quantum information processors. Provisional 64/100,064, filed June 26, 2026; nonprovisional 19/722,730 under 35 U.S.C. 111(a), claiming benefit under 119(e). Micro entity. 7 drawing sheets.<br>
+				<span class="status">Both applications were rejected. The stated ground concerned the use of AI in their preparation.</span><br>
+				<button class="abstract-toggle" aria-expanded="false" aria-controls="abs-patent">[<span class="chevron" aria-hidden="true">&#9656;</span>what&nbsp;it&nbsp;is]</button> <a href="docs/Provisional_64-100064_Specification.pdf" target="_blank" rel="noopener noreferrer">[provisional&nbsp;spec]</a> <a href="docs/Nonprovisional_19-722730_Specification.pdf" target="_blank" rel="noopener noreferrer">[nonprovisional&nbsp;spec]</a> <a href="docs/Patent_Drawings_7_Sheets.pdf" target="_blank" rel="noopener noreferrer">[drawings]</a></p>
+				<div id="abs-patent" class="abstract" hidden="until-found">
+					<p class="pullquote">&ldquo;An etch a sketch has two knobs, one for controlling x-y variance, one for controlling z variance of qubits, diagonal lines move faster and more controlled.&rdquo;</p>
+					<p>That is the whole idea. Two static flux knobs sit on a floating, split-island coupler between two fixed-frequency transmon qubits. One knob sets the residual longitudinal (ZZ) coupling; the other sets the residual single-excitation transverse exchange, by balancing a direct inductive path against a capacitive one. The Josephson network is gradiometric &mdash; two nested loops, common-mode and differential-mode, with their cross-mutual inductances nulled to first order &mdash; so the knobs stay close to independent instead of fighting each other.</p>
+					<p>The claimed contribution is the conditioning. The network is dimensioned so the two-by-two Jacobian relating those two idle observables to the two fluxes is full-rank and diagonally dominant across a fabrication-disorder envelope. Its determinant does not vanish, so the zero-ZZ contour and the zero-exchange contour cross transversely at an isolated bias point where both idle error channels are suppressed at once &mdash; with no AC drive. Fabrication disorder only translates that point rather than destroying it, which makes it trimmable per device.</p>
+				</div>
+
 				<h2>Tableau Public</h2>
 
 				<p><strong>All-ETF Portfolio Optimizer</strong><br>
@@ -224,6 +236,7 @@
 				<ul>
 					<li><strong>enjoi&#20139;&#21463;</strong> &mdash; live AI song-generation web app (<a href="https://enjoimusic.dev" target="_blank" rel="noopener noreferrer">enjoimusic.dev</a>). Python/FastAPI backend, React/TypeScript frontend, Cloudflare Workers edge, Dockerized GPU-capable render host, token-gated R2 sample CDN.</li>
 					<li><strong>Bonk Market</strong> &mdash; Unreal Engine 5.5 C++ market simulation <a href="https://store.steampowered.com/app/4785050/Bonk_Market/" target="_blank" rel="noopener noreferrer">shipped on Steam</a>. Deterministic minute-seeded price engine across 1,000 equities; Cloudflare Worker backend with KV, cron aggregation, and a global leaderboard.</li>
+					<li><strong>Gradiometric Dual-Flux Floating Tunable Coupler</strong> &mdash; authored and filed a provisional (64/100,064) and nonprovisional (19/722,730) utility application on a superconducting-qubit coupler giving two independent static controls over residual ZZ coupling and transverse exchange. Both applications were rejected.</li>
 					<li><strong>All-ETF Portfolio Optimizer</strong> &mdash; <a href="https://public.tableau.com/app/profile/kevin.he3159/vizzes" target="_blank" rel="noopener noreferrer">Tableau Public</a> dashboard over a Markowitz allocation dataset covering Vanguard&rsquo;s 76 ETFs, fed by a Python/Jupyter pipeline.</li>
 					<li><strong>Published author</strong> &mdash; eight titles including the four-book sequence <em>I Hate Swimming.</em>, produced through multi-agent authoring pipelines with continuity and review-board passes against a locked canon specification.</li>
 				</ul>
